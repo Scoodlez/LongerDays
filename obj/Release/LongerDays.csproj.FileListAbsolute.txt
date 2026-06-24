@@ -1,0 +1,12 @@
+F:\WyldeFlowersMods\obj\Release\LongerDays.csproj.AssemblyReference.cache
+F:\WyldeFlowersMods\obj\Release\LongerDays.GeneratedMSBuildEditorConfig.editorconfig
+F:\WyldeFlowersMods\obj\Release\LongerDays.AssemblyInfoInputs.cache
+F:\WyldeFlowersMods\obj\Release\LongerDays.AssemblyInfo.cs
+F:\WyldeFlowersMods\obj\Release\LongerDays.csproj.CoreCompileInputs.cache
+F:\SteamLibrary\steamapps\common\Wylde Flowers\Mods\LongerDays.deps.json
+F:\SteamLibrary\steamapps\common\Wylde Flowers\Mods\LongerDays.dll
+F:\SteamLibrary\steamapps\common\Wylde Flowers\Mods\LongerDays.pdb
+F:\WyldeFlowersMods\obj\Release\LongerDays.dll
+F:\WyldeFlowersMods\obj\Release\refint\LongerDays.dll
+F:\WyldeFlowersMods\obj\Release\LongerDays.pdb
+F:\WyldeFlowersMods\obj\Release\ref\LongerDays.dll
